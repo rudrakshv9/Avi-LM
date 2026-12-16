@@ -174,13 +174,26 @@ At the start of a new session, inspect the current repository and relevant docum
 
 ## 11. Current Repository Status
 
-At the time this document is initialized:
+**Last updated:** 2026-12-17
 
-- The public GitHub repository exists at `rudrakshv9/Avi-LM`.
-- The default branch is `main`.
-- The repository contains the initial `README.md`, `LICENSE`, and `.gitignore`.
-- `AGENTS.md` has been added and establishes the permanent agent working rules.
-- This file is the first project-context document.
-- The remaining planned documentation files and implementation structure have not yet been created.
+The public GitHub repository `rudrakshv9/Avi-LM` exists, and its default branch is `main`.
+
+The following root-level files are present:
+
+- `README.md`
+- `LICENSE`
+- `.gitignore`
+- `AGENTS.md`
+- `AGENT_LOG.md`
+- `PROJECT_CONTEXT.md`
+- `DEVELOPMENT_LOG.md`
+- `ARCHITECTURE.md`
+- `DECISIONS.md`
+
+The documentation foundation is in place: contributor/agent instructions, project context, planned architecture, approved decision records, milestone history, and task-level agent activity history.
+
+The approved target directories and implementation components (including notebooks, `src/avi_lm/`, `app/`, `configs/`, `tests/`, and `scripts/`) have not yet been established as working implementation. No dataset, tokenizer, model, training run, evaluation result, checkpoint, inference pipeline, or Streamlit application has been implemented or verified.
+
+**Current phase:** preparing to begin dataset engineering. The next work is to investigate candidate public sources and their usage terms, then propose an initial corpus schema and collection plan for project-owner review before collecting data.
 
 Update this section as repository state changes. Do not leave historical status statements presented as current facts after they become outdated.
