@@ -88,3 +88,16 @@ Keep entries chronological and append-only. If a previous entry needs correction
 - **Validation:** Fetched `AGENT_LOG.md` from the default branch after creation and inspected the committed contents.
 - **Commit:** `d4837534488622e4e7ccba5068f3759d54b08d76`.
 - **Handoff:** Refresh the stale repository-status section in `PROJECT_CONTEXT.md` and ensure `README.md` accurately describes the planning/documentation stage. Then prioritize dataset source research, licensing/provenance review, and an initial corpus design before collecting data.
+
+
+### A-008 — Refresh public README and current project context
+
+- **Date:** 2026-12-17
+- **Task:** Bring the public project overview and repository-status documentation up to date before implementation.
+- **Actions and files:**
+  - Expanded `README.md` from a one-line description into a public-facing overview covering the project goal, planned pipeline, development workflow, data scope, documentation links, and current limitations.
+  - Updated Section 11 of `PROJECT_CONTEXT.md` to list the documentation files currently present and distinguish them from implementation components that have not yet been created or verified.
+  - Recorded dataset engineering as the next project phase without implying that data collection has begun.
+- **Validation:** Both files were fetched from GitHub before editing. Updates were committed successfully. Post-update verification is recorded below.
+- **Commits:** `PROJECT_CONTEXT.md`: `7a84d5d8fe0ef28fb0ad57d0a56175e7491d3859`; `README.md`: `532122d9ec879a1d71bf28e578ce1ab1a3d69a0f`.
+- **Handoff:** Begin dataset-source research and licensing/provenance review. Present candidate sources and a proposed initial corpus schema/collection plan for project-owner approval before collecting material.
